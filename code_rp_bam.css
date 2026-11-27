@@ -1,43 +1,62 @@
 /* --- COULEURS GÉNÉRALES --- */
 
 {
-  --accent0:	var(--perso1);
-  --accent1:    var(--perso2);
-  --accent2:	var(--perso3);
-  --accent3:    var(--perso4);
-  --accent4:	var(--perso4);
-  --accent5:    var(--perso3);
+  --accent0: var(--perso1);
+  --accent1: var(--perso2);
+  --accent2: var(--perso3);
+  --accent3: var(--perso4);
+  --accent4: var(--perso4);
+  --accent5: var(--perso3);
 }
 
   /* --- COULEURS DE ESLEM --- */
 
 eslem {
    color-scheme: light;
-  --perso1:   #828A56;
-  --perso2:   #6A5836;
-  --perso3:   #BBA171;
-  --perso4:   #393E21;
-  --dia:      #6B753E;
+  --perso1: #828A56;
+  --perso2: #6A5836;
+  --perso3: #BBA171;
+  --perso4: #393E21;
+  --dia: #6B753E;
 }
 
 eslem {
    color-scheme: dark;
-  --perso1:   #575D39;
-  --perso2:   #56472B;
-  --perso3:   #382C15;
-  --perso4:   #6B753E;
-  --dia:      #6B753E;
+  --perso1: #575D39;
+  --perso2: #56472B;
+  --perso3: #382C15;
+  --perso4: #6B753E;
+  --dia: #6B753E;
 }
 
   /* --- COULEURS DE LAMIA --- */
 
 lamia {
+  --perso1: #711C1C;
+  --perso2: #AB3244;
+  --perso3: #85182A;
+  --perso4: #A22626;
+  --dia: #A22626;
+}
+
+  /* --- COULEURS DE PERNELLE --- */
+
+perry {
    color-scheme: light;
-  --perso1:   #711C1C;
-  --perso2:   #AB3244;
-  --perso3:   #85182A;
-  --perso4:   #A22626;
-  --dia:      #A22626;
+  --perso1: #49546A;
+  --perso2: #5F3551;
+  --perso3: #72586A;
+  --perso4: #606B7F;
+  --dia: #6A5C76;
+}
+
+perry {
+   color-scheme: dark;
+  --perso1: #59667D;
+  --perso2: #7B526E;
+  --perso3: #5F3551;
+  --perso4: #273651;
+  --dia: #6A5C76;
 }
 
   /* --- BALISES --- */
