@@ -1,41 +1,36 @@
-/* --- COULEURS GÉNÉRALES --- */
-
-{
-  --accent0: var(--perso1) !important;
-  --accent1: var(--perso2) !important;
-  --accent2: var(--perso3) !important;
-  --accent3: var(--perso4) !important;
-  --accent4: var(--perso4) !important;
-  --accent5: var(--perso3) !important;
-}
-
   /* --- COULEURS DE ESLEM --- */
 
 eslem {
    color-scheme: light;
-  --perso1: #828A56;
-  --perso2: #6A5836;
-  --perso3: #BBA171;
-  --perso4: #393E21;
+  --accent0: #828A56 !important;
+  --accent1: #6A5836 !important;
+  --accent2: #BBA171 !important;
+  --accent3: #393E21 !important;
+  --accent4: var(--accent3) !important;
+  --accent5: var(--accent2) !important;
   --dia: #6B753E;
 }
 
 eslem {
    color-scheme: dark;
-  --perso1: #575D39;
-  --perso2: #56472B;
-  --perso3: #382C15;
-  --perso4: #6B753E;
+  --accent0: #575D39 !important;
+  --accent1: #56472B !important;
+  --accent2: #382C15 !important;
+  --accent3: #6B753E !important;
+  --accent4: var(--accent3) !important;
+  --accent5: var(--accent2) !important;
   --dia: #6B753E;
 }
 
   /* --- COULEURS DE LAMIA --- */
 
 lamia {
-  --perso1: #711C1C;
-  --perso2: #AB3244;
-  --perso3: #85182A;
-  --perso4: #A22626;
+  --accent0: #711C1C !important;
+  --accent1: #AB3244 !important;
+  --accent2: #85182A !important;
+  --accent3: #A22626 !important;
+  --accent4: var(--accent3) !important;
+  --accent5: var(--accent2) !important;
   --dia: #A22626;
 }
 
@@ -43,19 +38,23 @@ lamia {
 
 perry {
    color-scheme: light;
-  --perso1: #49546A;
-  --perso2: #5F3551;
-  --perso3: #72586A;
-  --perso4: #606B7F;
+  --accent0: #49546A !important;
+  --accent1: #5F3551 !important;
+  --accent2: #72586A !important;
+  --accent3: #606B7F !important;
+  --accent4: var(--accent3) !important;
+  --accent5: var(--accent2) !important;
   --dia: #6A5C76;
 }
 
 perry {
    color-scheme: dark;
-  --perso1: #59667D;
-  --perso2: #7B526E;
-  --perso3: #5F3551;
-  --perso4: #273651;
+  --accent0: #59667D !important;
+  --accent1: #7B526E !important;
+  --accent2: #5F3551 !important;
+  --accent3: #273651 !important;
+  --accent4: var(--accent3) !important;
+  --accent5: var(--accent2) !important;
   --dia: #6A5C76;
 }
 
