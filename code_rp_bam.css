@@ -1,12 +1,12 @@
 /* --- COULEURS GÉNÉRALES --- */
 
 {
-  --accent0: var(--perso1);
-  --accent1: var(--perso2);
-  --accent2: var(--perso3);
-  --accent3: var(--perso4);
-  --accent4: var(--perso4);
-  --accent5: var(--perso3);
+  --accent0: var(--perso1) !important;
+  --accent1: var(--perso2) !important;
+  --accent2: var(--perso3) !important;
+  --accent3: var(--perso4) !important;
+  --accent4: var(--perso4) !important;
+  --accent5: var(--perso3) !important;
 }
 
   /* --- COULEURS DE ESLEM --- */
